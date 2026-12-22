@@ -92,6 +92,17 @@ My interests include **LLM interpretability**, **deep learning**, **model evalua
 
 <table>
 <tr><td width="50%">
+<img src="assets/card-sae.svg" width="100%" alt="Sparse Autoencoder Faithfulness" />
+<b>Sparse Autoencoder Faithfulness — LLM Interpretability</b><br/>
+Graduate capstone evaluating ReLU, TopK and JumpReLU sparse autoencoders on GPT-2 Small and Gemma 2 2B across reconstruction, truth probing, behavioral fidelity and causal steering.<br/>
+<i>Collaborative research project</i>
+</td><td width="50%">
+<img src="assets/card-oil.svg" width="100%" alt="Crude Oil Price Forecasting" />
+<b>Crude Oil Price Forecasting</b><br/>
+Deep-learning time-series forecasting using LSTM and GRU models, economic features and futures basis, with rolling validation and comparisons against random-walk baselines.<br/>
+<i>Collaborative academic project</i>
+</td></tr>
+<tr><td width="50%">
 <a href="https://github.com/aditi650/kubernetes-predicting-models"><img src="assets/card-kubernetes.svg" width="100%" alt="Kubernetes Pod Overload Prediction" /></a>
 <b>Kubernetes Pod Overload Prediction</b><br/>
 Machine-learning models for predicting resource overload from CPU and memory metrics, with an evaluation of threshold-driven scaling behavior.<br/>
@@ -131,16 +142,6 @@ ML algorithms and linear algebra from scratch using Python and NumPy.<br/>
 <a href="https://github.com/aditi650/TensorTonic-Solutions">Explore repository →</a>
 </td></tr>
 </table>
-
-### ✧ Projects I'm currently working on
-
-**Sparse Autoencoder Faithfulness — LLM Interpretability**  
-Researching how sparse autoencoders preserve language-model activations, truth-related representations, and causal behavior. Comparing **GPT-2 Small** and **Gemma 2 2B** with **ReLU, TopK, and JumpReLU** architectures across reconstruction, probing, and steering evaluations.
-
-**Oil Price Forecasting — Time Series & Deep Learning**  
-Building and evaluating **LSTM/GRU** forecasting approaches for **WTI and Brent** oil prices, with feature analysis and model comparisons.
-
-
 
 ---
 
